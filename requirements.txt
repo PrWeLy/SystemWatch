@@ -1,0 +1,15 @@
+# SystemWatch bağımlılıkları
+# Kurulum: pip install -r requirements.txt
+# Test edilen sürümler: psutil 7.2.2, matplotlib 3.11.2, pandas 3.1.2
+
+psutil>=5.9,<8
+matplotlib>=3.7,<4
+pandas>=2.1,<4
+
+# NVIDIA GPU izleme (Windows + Linux). NVIDIA olmayan makinede zararsız.
+# NVML başlatılamazsa GPU izleme diğer kaynaklarla (PDH/sysfs) devam eder.
+nvidia-ml-py>=12.535
+
+# Not: tkinter pip ile kurulmaz.
+#   Windows/macOS: python.org yükleyicisiyle birlikte gelir.
+#   Linux: dağıtım paketiyle kurulur (Arch: tk, Debian/Ubuntu: python3-tk).
